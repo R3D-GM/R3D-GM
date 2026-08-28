@@ -1,4 +1,6 @@
 #About Me
+
+
 I’m a Software Engineering student and technology enthusiast who enjoys learning, building, and exploring new ideas through technology. I’m currently working on web development and UI/UX design, while looking forward to expanding into artificial intelligence and machine learning. I enjoy turning ideas into practical projects, improving my skills through hands-on experience, and discovering new technologies along the way. I’m always curious, open to learning, and focused on growing into a developer who can build meaningful and innovative solutions.
 
 
