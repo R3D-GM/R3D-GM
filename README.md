@@ -1,6 +1,6 @@
+#About Me
+I’m a Software Engineering student and technology enthusiast who enjoys learning, building, and exploring new ideas through technology. I’m currently working on web development and UI/UX design, while looking forward to expanding into artificial intelligence and machine learning. I enjoy turning ideas into practical projects, improving my skills through hands-on experience, and discovering new technologies along the way. I’m always curious, open to learning, and focused on growing into a developer who can build meaningful and innovative solutions.
 
-# 💫 About Me:
-ia m working on web designing adi wil be woekring on ai i really am pasisonate about technologyI'm a software and data enthusiast with a growing focus on machine learning and data analytics, currently deepening my Python and ML skills through hands-on training and certifications. I'm also drawn to UI/UX design — I like making things that are technically solid and pleasant to use. Right now I'm building up my project portfolio, and always open to learning something new
 
 
 ## 🌐 Socials:
