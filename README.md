@@ -1,62 +1,21 @@
-<h1 align="center">Hi 👋, I'm Rediet Girma</h1>
-<h3 align="center">AI Engineer in training | Building intelligent, real-world systems with LLMs & RAG</h3>
+# 💫 About Me:
+### About Me<br><br>I'm a fourth-year Software Engineering student at Arba Minch University, focused on building a career in AI Engineering. My work centers on applied machine learning and large language model systems — particularly Retrieval-Augmented Generation (RAG) pipelines and production-ready ML applications.<br><br>Currently building: AI-powered applications and RAG systems that solve practical, real-world problems.<br><br>Currently deepening: Advanced RAG architectures, LLM evaluation methods, AI agents, LangChain, and model deployment.<br><br>Open to:Collaboration on AI/ML projects, LLM applications, NLP, and intelligent automation.<br><br>Technical focus: Python, Machine Learning, NLP, Scikit-learn, Hugging Face, RAG, FAISS, LLMs, FastAPI.<br><br>I'm drawn to the challenge of turning ambiguous, real-world problems into well-engineered, intelligent solutions.
+
+
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:redietgirma2930@gmail.com) 
+
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=R3D-GM&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=R3D-GM&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=R3D-GM&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=R3D-GM&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 🚀 About Me
-
-- 🎓 Final-year Software Engineering student at **Arba Minch University** (graduating June 2028)
-- 🔭 Currently building **AI-powered applications, RAG pipelines, and production ML systems**
-- 🌱 Deepening my skills in **Advanced RAG, LLM Evaluation, AI Agents, LangChain, and model deployment**
-- 🤝 Open to collaborating on **AI/ML projects, LLM applications, NLP, and intelligent automation**
-- 🆘 Looking for help with **scaling AI systems, LLM optimization, and shipping production-ready ML models**
-- 💬 Ask me about **Python, Machine Learning, NLP, Scikit-learn, Hugging Face, RAG, FAISS, LLMs, FastAPI**
-- ⚡ Fun fact: I love turning real-world problems into intelligent solutions through AI and machine learning
-
----
-
-### 🧰 Tech Stack
-
-**Languages & Core**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**ML & Data Science**
-![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**GenAI / LLM**
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
-![HuggingFace](https://img.shields.io/badge/-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FAISS](https://img.shields.io/badge/-FAISS-005571?style=flat-square)
-
-**Backend & Tools**
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 💡 Featured Projects
-
-- **[RAG ChatBot](https://github.com/R3D-GM/RAG-ChatBot)** — CrediTrust Complaint Analysis chatbot built with Python, Gradio, FAISS, Sentence Transformers, and an LLM API
-- **[Support Ticket Classification](https://github.com/R3D-GM/FUTURE_ML_02)** — TF-IDF + Logistic Regression model classifying 47,837 tickets at 85.2% accuracy
-- **[Resume Screening & Candidate Ranking](https://github.com/R3D-GM/FUTURE_ML_03)** — spaCy + TF-IDF + cosine similarity system ranking 2,484 resumes
-
----
-
-### 🌐 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/redietgm)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://rediet-portfolio-snowy.vercel.app/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:redietgirma2930@gmail.com)
-
----
-
-### 📊 GitHub Stats
-
-![Rediet's GitHub stats](https://github-readme-stats.vercel.app/api?username=R3D-GM&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=R3D-GM&layout=compact&theme=radical)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
